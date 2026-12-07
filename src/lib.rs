@@ -309,7 +309,7 @@ mod tests {
 
     #[test]
     fn test_parse_unknown_key() {
-        let text = format!("title T\nlinux /v\nbogus x\n");
+        let text = "title T\nlinux /v\nbogus x\n".to_string();
         assert!(matches!(
             parse_entry(&text),
             Err(BootEntryError::Parse { .. })
