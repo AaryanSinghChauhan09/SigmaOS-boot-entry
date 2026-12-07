@@ -11,7 +11,7 @@
 
 use std::process::ExitCode;
 
-use boot_entry::{parse_entry, render_entry, BootEntry, Entry};
+use boot_entry::{render_entry, BootEntry, Entry};
 
 fn fail(msg: impl std::fmt::Display) -> ExitCode {
     eprintln!("sigmaos-boot-entry: {msg}");
