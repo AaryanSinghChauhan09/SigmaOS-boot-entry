@@ -241,6 +241,12 @@ impl BootEntry {
     }
 }
 
+impl Default for BootEntry {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 fn validate_name(name: &str) -> Result<(), BootEntryError> {
     if name.is_empty()
         || name.contains('/')
