@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-boot-entry — manage systemd-boot style .conf entries.
 //!
 //! Commands:
