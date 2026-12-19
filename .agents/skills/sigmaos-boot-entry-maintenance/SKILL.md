@@ -1,6 +1,6 @@
 ---
 name: sigmaos-boot-entry-maintenance
-description: Maintain SigmaOS-boot-entry (system): boot entry component
+description: "Maintain SigmaOS-boot-entry (system): boot entry component"
 ---
 
 # SigmaOS-boot-entry Maintenance & Parity Skill
