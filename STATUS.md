@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** boot entry component
+- **Description:** boot-loader entry management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-boot-entry` · Version `0.1.0` · Kind `boot` · Category `Boot`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
