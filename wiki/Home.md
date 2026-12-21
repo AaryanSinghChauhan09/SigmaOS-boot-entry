@@ -4,7 +4,7 @@ boot entry component
 
 ## Overview
 
-`SigmaOS-boot-entry` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-boot-entry` — boot-loader entry management. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
