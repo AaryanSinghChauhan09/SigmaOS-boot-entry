@@ -4,7 +4,7 @@ boot entry component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-boot-entry`
 - **Maturity:** Implemented
 - **Language:** rust
 
