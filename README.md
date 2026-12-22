@@ -1,6 +1,6 @@
 # SigmaOS-boot-entry
 
-- **Description:** boot entry component
+- **Description:** boot-loader entry management
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~479 non-empty LOC
 - **Tests:** `tests/` present
