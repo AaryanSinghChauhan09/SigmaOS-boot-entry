@@ -3,7 +3,7 @@ name = "SigmaOS-boot-entry"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS boot-entry component - boot"
+description = "boot-loader entry management"
 
 [lib]
 name = "boot_entry"
